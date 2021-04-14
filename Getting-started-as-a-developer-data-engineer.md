@@ -1,0 +1,36 @@
+## Getting started
+
+[Github](#Github)
+[Cloud.gov.au](#cloudgovau)
+[AWS](#aws)
+
+### Github
+All code is stored in either the govau or ausdto organisation. To request access to these organisations, contact support@cloud.gov.au and send them your github username.
+
+
+### Cloud.gov.au
+
+All of our web products are stored on cloud.gov.au, which is built upon cloud foundry. 
+
+To get access to cloud.gov.au send the following email to support@cloud.gov.au
+
+```
+G`Day cloud.gov.au team
+
+Could you please create a cloud.gov.au account for me?
+
+email: <your email here>
+Mobile number: <your mobile number here>
+
+Regards,
+
+Jane Doe
+<your team name here>
+```
+
+You can [read more on cloud.gov.au](https://docs.cloud.gov.au/) on their website.
+
+
+### AWS
+
+Access to AWS 
