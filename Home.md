@@ -1,1 +1,1 @@
-Welcome to the observatory-website wiki!
+Welcome to the Observatory team
