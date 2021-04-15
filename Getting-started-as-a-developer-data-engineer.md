@@ -33,7 +33,7 @@ You can [read more on cloud.gov.au](https://docs.cloud.gov.au/) on their website
 
 ### AWS
 
-Email support@cloud.gov.au for access to AWS, with the role of `datagovau-support`.
+Email support@cloud.gov.au for access to AWS, with the role of `datagovau-support`. This is used to do maintenance work on data.gov.au/data
 
 
 ### Google cloud
