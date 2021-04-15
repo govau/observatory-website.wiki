@@ -9,6 +9,10 @@ Things we prefer to use:
 
 We use the [Australian Government Design System](https://designsystem.gov.au/) for all front end work. This been built by and for government front end applications.
 
+## Design tools
+
+We use Figma for design because it's cross platform and works in browser, making it easy to share designs with anyone.
+
 ## Building static websites
 
 We prefer to use [GatsbyJs](https://www.gatsbyjs.com/) for building static sites. The whole team knows markdown, so we use github/markdown for the CMS aspect of these static applications. 
