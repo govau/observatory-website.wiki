@@ -19,12 +19,29 @@ https://github.com/AusDTO/observatory-app
 
 We created a dashboard that shows how users interact with government web services. The data is aggregated across 508 digital services.
 
+**URL**
+https://analytics.service.gov.au/
+
+**Repository**
+https://github.com/govau/ursa-major
 
 
 ### Data.gov.au/ckan
 
+This is the open data portal built using the open source software CKAN.
+
+**URL**
+https://data.gov.au/data
 
 ### Data.gov.au Magda
+
+Magda is the platform which crawls all Australian open data portals and federates the data in a single place. There are over 90,000 datasets on the Magda platform.
+
+**URL**
+https://data.gov.au
+
+**Github**
+https://github.com/magda-io/magda
 
 
 ### Gallileo
