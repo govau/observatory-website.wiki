@@ -17,6 +17,10 @@ We use Figma for design because it's cross platform and works in browser, making
 
 We prefer to use [GatsbyJs](https://www.gatsbyjs.com/) for building static sites. The whole team knows markdown, so we use github/markdown for the CMS aspect of these static applications. 
 
+## Backend technologies
+
+We use NodeJs for most of our backend applications. It's easy to use and fast to set up.
+
 ## Hosting web applications
 
 Most of our web applications are hosted on cloud.gov.au.
