@@ -5,7 +5,7 @@
 - [AWS](#aws)
 
 ### Github
-All code is stored in either the govau or ausdto organisation. To request access to these organisations, contact support@cloud.gov.au and send them your github username.
+All code is stored in either the [govau](https://github.com/govau) or [ausdto](https://github.com/ausDto) organisation. To request access to these organisations, contact support@cloud.gov.au and send them your github username.
 
 
 ### Cloud.gov.au
