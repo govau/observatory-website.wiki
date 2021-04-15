@@ -1,5 +1,5 @@
 
-We don't really have a specified technology stack. It's usually what works for the given situation.
+We don't really have a specified technology stack. It's usually whatever stack works to deliver the solution in a simple, secure and clean way.
 
 Things we prefer to use:
 
@@ -19,9 +19,10 @@ We use the [Australian Government Design System](https://designsystem.gov.au/) f
 
 We prefer to use [GatsbyJs](https://www.gatsbyjs.com/) for building static sites. The whole team knows markdown, so we use github/markdown for the CMS aspect of these static applications. 
 
-## Backend applications
+## Backend applications/Dynamic applications
 
-We use NodeJs for most of our backend applications. It's easy to use and fast to set up.
+We use NodeJs for most of our backend applications. It's easy to use and fast to set up. 
+
 
 ## Hosting web apps
 
