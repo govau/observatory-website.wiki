@@ -1,3 +1,12 @@
+## Contents
+
+- [Observatory website](#observatory-website)
+- [Observatory App](#observatoryapp)
+- [Analytics dashboard](#analyticsservicegovau)
+- [Data gov au CKAN](#datagovauckan)
+- [Data gov au Magda](#datagovaumagda) 
+
+
 ### Observatory website
 This is our product site where we showcase our blogs, research and our terms of service for the whole of government analytics subscription.
 
@@ -7,6 +16,8 @@ https://observatory.service.gov.au/
 **Repository**
 https://github.com/govau/observatory-website
 
+<br />
+
 ### ObservatoryApp
 We created an alpha analytics tool which allowed users to access unique and actionable insights on their analytics data.
 It was built on a React/Graphql/NodeJs stack, with data being collected from BigQuery.
@@ -14,6 +25,7 @@ It was built on a React/Graphql/NodeJs stack, with data being collected from Big
 **Repository**
 https://github.com/AusDTO/observatory-app
 
+<br />
 
 ### Analytics.service.gov.au
 
@@ -25,13 +37,16 @@ https://analytics.service.gov.au/
 **Repository**
 https://github.com/govau/ursa-major
 
+<br />
 
-### Data.gov.au/ckan
+### Data.gov.au Ckan
 
 This is the open data portal built using the open source software CKAN.
 
 **URL**
 https://data.gov.au/data
+
+<br />
 
 ### Data.gov.au Magda
 
@@ -43,5 +58,6 @@ https://data.gov.au
 **Github**
 https://github.com/magda-io/magda
 
+<br />
 
 ### Gallileo
