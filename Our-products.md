@@ -20,7 +20,7 @@ https://github.com/govau/observatory-website
 
 ### ObservatoryApp
 We created an alpha analytics tool which allowed users to access unique and actionable insights on their analytics data.
-It was built on a React/Graphql/NodeJs stack, with data being collected from BigQuery.
+It was built on a React/Graphql/NodeJs stack, with data pipeline from BigQuery.
 
 **Repository**
 https://github.com/AusDTO/observatory-app
