@@ -3,7 +3,7 @@
 - [Observatory website](#observatory-website)
 - [Observatory App](#observatoryapp)
 - [Analytics dashboard](#analyticsservicegovau)
-- [Data gov au CKAN](#datagovauckan)
+- [Data gov au CKAN](#datagovau-ckan)
 - [Data gov au Magda](#datagovau-magda) 
 
 
