@@ -1,8 +1,8 @@
 ## Getting started
 
-[Github](#Github)
-[Cloud.gov.au](#cloudgovau)
-[AWS](#aws)
+- [Github](#Github)
+- [Cloud.gov.au](#cloudgovau)
+- [AWS](#aws)
 
 ### Github
 All code is stored in either the govau or ausdto organisation. To request access to these organisations, contact support@cloud.gov.au and send them your github username.
