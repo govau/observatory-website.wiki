@@ -46,6 +46,9 @@ This is the open data portal built using the open source software CKAN.
 **URL**
 https://data.gov.au/data
 
+**Documentation**
+https://docs.ckan.org/en/2.9/contributing/architecture.html
+
 <br />
 
 ### Data.gov.au Magda
@@ -55,7 +58,7 @@ Magda is the platform which crawls all Australian open data portals and federate
 **URL**
 https://data.gov.au
 
-**Github**
+**Github and documentation**
 https://github.com/magda-io/magda
 
 <br />
