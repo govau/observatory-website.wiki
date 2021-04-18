@@ -37,3 +37,6 @@ Email support@cloud.gov.au for access to AWS, with the role of `datagovau-suppor
 
 
 ### Google cloud
+
+
+##  Get started in data engineer role
