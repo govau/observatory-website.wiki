@@ -31,6 +31,8 @@ Jane Doe
 You can [read more on cloud.gov.au](https://docs.cloud.gov.au/) on their website.
 
 
+***
+
 ### AWS
 
 Email support@cloud.gov.au for access to AWS, with the role of `datagovau-support`. This is used to do maintenance work on data.gov.au/data
@@ -85,7 +87,7 @@ The data scripts developed in SQL and Python are available in following Github r
 <br>	• Observatory Service – the details of data scripts can be found in documentation guide.
 
 
-## IDE
+## Integrated Development Environment (IDE)
 
 ### Visual Studio
 Editor SQL and Python scripts integrated with github
@@ -95,3 +97,5 @@ Limited function for code editing
 
 ### BigQuery SQL web editor
 SQL code parsing for syntax and executing code
+
+***
