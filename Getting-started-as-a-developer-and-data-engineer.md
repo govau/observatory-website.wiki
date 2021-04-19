@@ -83,8 +83,8 @@ Data Visualisation tool to produce data reports using advance scripting machine 
 ### Github Repository for publishing data scripts
 
 The data scripts developed in SQL and Python are available in following Github repository.  The scripts are used to build data pipelines. 
-<br>	• Galileo repository
-<br>	• Observatory Service – the details of data scripts can be found in documentation guide.
+<br>	• [Galileo repository](https://github.com/govau/GAlileo.git)
+<br>	• [Observatory Service](https://github.com/AusDTO/observatory-app.git) – the details of [data scripts](https://github.com/AusDTO/observatory-app/tree/master/bq_scripts) can be found in documentation guide.
 
 
 ## Integrated Development Environment (IDE)
