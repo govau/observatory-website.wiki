@@ -49,6 +49,49 @@ Email support@cloud.gov.au for access to AWS, with the role of `datagovau-suppor
 	• Data on data.gov.au is hosted using CKAN
 	• Geo dataset on nationalmap.gov.au is hosted on MAGDA platform which is maintained by Geoscience Australia.
 
-### Google cloud
+## Data Tools
 
-</br>
+### Airflow
+Tool to develop data pipeline using python
+
+### Google cloud
+### BigQuery
+Data warehouse to store and process large volume of data for analytics
+
+Access to BigQuery
+<br>	• Request Business Service Team (BST) to create @digital.gov.au account
+<br>	• Request product manager/data engineer to grant permissions for BigQuery 
+
+Access to Google Cloud Storage
+<br>	• Request Business Service Team (BST) to create @digital.gov.au account
+<br>	• Request product manager/data engineer to grant permissions for Google Cloud Storage
+
+### SQL
+BigQuery SQL to extract semi-structure data
+
+### Python
+Data translation and formatting
+
+### Data Studio
+Google’s visualisation tool to produce data reports
+
+### PowerBI
+Data Visualisation tool to produce data reports using advance scripting machine learning tools
+
+### Github Repository for publishing data scripts
+
+The data scripts developed in SQL and Python are available in following Github repository.  The scripts are used to build data pipelines. 
+<br>	• Galileo repository
+<br>	• Observatory Service – the details of data scripts can be found in documentation guide.
+
+
+## IDE
+
+### Visual Studio
+Editor SQL and Python scripts integrated with github
+
+### Pycharm community edition
+Limited function for code editing
+
+### BigQuery SQL web editor
+SQL code parsing for syntax and executing code
