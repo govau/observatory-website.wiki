@@ -39,6 +39,11 @@ Email support@cloud.gov.au for access to AWS, with the role of `datagovau-suppor
 
 ## Data responsibility at Observatory
 
+	•	Google Analytics data for whole of Government
+	•	Government organisations data published on data.gov.au
+	•	Geo dataset published on nationalmap.gov.au
+	•	Other varied data sources, data pipelines outputs in Google Cloud Storage
+
 ### Google cloud
 
 </br>
