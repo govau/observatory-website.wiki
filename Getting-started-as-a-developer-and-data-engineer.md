@@ -38,11 +38,16 @@ Email support@cloud.gov.au for access to AWS, with the role of `datagovau-suppor
 <br>
 
 ## Data responsibility at Observatory
+	• Google Analytics data for whole of Government
+	• Government organisations data published on data.gov.au
+	• Geo dataset published on nationalmap.gov.au
+	• Other varied data sources, data pipelines outputs in Google Cloud Storage
 
-	•	Google Analytics data for whole of Government
-	•	Government organisations data published on data.gov.au
-	•	Geo dataset published on nationalmap.gov.au
-	•	Other varied data sources, data pipelines outputs in Google Cloud Storage
+
+## Data store at Observatory
+	• The Google Analytics data is ingested in cloud data warehouse hosted on Google Cloud Platform BigQuery service.
+	• Data on data.gov.au is hosted using CKAN
+	• Geo dataset on nationalmap.gov.au is hosted on MAGDA platform which is maintained by Geoscience Australia.
 
 ### Google cloud
 
