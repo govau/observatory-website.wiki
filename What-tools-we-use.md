@@ -8,7 +8,7 @@ We don't really have a specified technology stack. It's usually whatever stack w
 - [Backends](#backend-applications)
 - [Hosting](#hosting-web-apps)
 - [CI/CD](#continuous-integration-and-deployment) 
-- [Data Tools](https://github.com/govau/observatory-website/wiki/What-tools-we-use/_edit#data-tools)
+- [Data Tools](#data-tools)
 
 <div style="max-width: 42rem;">
 
