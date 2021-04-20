@@ -3,6 +3,7 @@
 - [Github](#Github)
 - [Cloud.gov.au](#cloudgovau)
 - [AWS](#aws)
+- [Observatory Data](https://github.com/govau/observatory-website/wiki/Getting-started-as-a-developer-and-data-engineer/_edit#data-responsibility-at-observatory)
 
 ### Github
 All code is stored in either the [govau](https://github.com/govau) or [ausdto](https://github.com/ausDto) organisation. To request access to these organisations, contact support@cloud.gov.au and send them your github username.
@@ -51,51 +52,14 @@ Email support@cloud.gov.au for access to AWS, with the role of `datagovau-suppor
 	• Data on data.gov.au is hosted using CKAN
 	• Geo dataset on nationalmap.gov.au is hosted on MAGDA platform which is maintained by Geoscience Australia.
 
-## Data Tools
 
-### Airflow
-Tool to develop data pipeline using python
 
-### Google cloud
-### BigQuery
-Data warehouse to store and process large volume of data for analytics
 
-Access to BigQuery
-<br>	• Request Business Service Team (BST) to create @digital.gov.au account
-<br>	• Request product manager/data engineer to grant permissions for BigQuery 
-
-Access to Google Cloud Storage
-<br>	• Request Business Service Team (BST) to create @digital.gov.au account
-<br>	• Request product manager/data engineer to grant permissions for Google Cloud Storage
-
-### SQL
-BigQuery SQL to extract semi-structure data
-
-### Python
-Data translation and formatting
-
-### Data Studio
-Google’s visualisation tool to produce data reports
-
-### PowerBI
-Data Visualisation tool to produce data reports using advance scripting machine learning tools
-
-### Github Repository for publishing data scripts
+## Github Repository for publishing data scripts
 
 The data scripts developed in SQL and Python are available in following Github repository.  The scripts are used to build data pipelines. 
 <br>	• [Galileo repository](https://github.com/govau/GAlileo.git)
 <br>	• [Observatory Service](https://github.com/AusDTO/observatory-app.git) – the details of [data scripts](https://github.com/AusDTO/observatory-app/tree/master/bq_scripts) can be found in documentation guide.
 
-
-## Integrated Development Environment (IDE)
-
-### Visual Studio
-Editor SQL and Python scripts integrated with github
-
-### Pycharm community edition
-Limited function for code editing
-
-### BigQuery SQL web editor
-SQL code parsing for syntax and executing code
 
 ***
