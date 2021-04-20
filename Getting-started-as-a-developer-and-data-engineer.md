@@ -3,7 +3,7 @@
 - [Github](#Github)
 - [Cloud.gov.au](#cloudgovau)
 - [AWS](#aws)
-- [Observatory Data](https://github.com/govau/observatory-website/wiki/Getting-started-as-a-developer-and-data-engineer/_edit#data-responsibility-at-observatory)
+- [Observatory Data](#data-responsibility-at-observatory)
 
 ### Github
 All code is stored in either the [govau](https://github.com/govau) or [ausdto](https://github.com/ausDto) organisation. To request access to these organisations, contact support@cloud.gov.au and send them your github username.
