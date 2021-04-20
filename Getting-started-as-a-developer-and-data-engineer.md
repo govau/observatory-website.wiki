@@ -1,4 +1,4 @@
-## Getting started
+## Contents
 
 - [Github](#Github)
 - [Cloud.gov.au](#cloudgovau)
