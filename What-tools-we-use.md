@@ -1,7 +1,7 @@
 
 We don't really have a specified technology stack. It's usually whatever stack works to deliver the solution in a simple, secure and clean way.
 
-Things we prefer to use:
+## Contents
 
 - [Front-end](#front-end)
 - [Static websites](#static-websites)
