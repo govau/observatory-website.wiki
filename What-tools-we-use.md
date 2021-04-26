@@ -43,7 +43,7 @@ We use Figma for design because it's cross platform and works in browser, making
 ### Airflow
 Tool to develop data pipeline using python
 
-### Google cloud
+## Google cloud
 ### BigQuery
 Data warehouse to store and process large volume of data for analytics
 
