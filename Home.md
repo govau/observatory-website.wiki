@@ -1,4 +1,4 @@
-Welcome to the Observatory team. Please read docs below to read more about what we do and how we work :)
+Welcome to the Observatory team. Please read docs below to read more about what we do and how we work
 
 ## Contents
 - [Getting started as a developer and data engineer](https://github.com/govau/observatory-website/wiki/Getting-started-as-a-developer-and-data-engineer)
