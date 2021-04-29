@@ -23,6 +23,8 @@ Could you please create a cloud.gov.au account for me?
 email: <your email here>
 Mobile number: <your mobile number here>
 
+Could I please have access to the Analytics space.
+
 Regards,
 
 Jane Doe
